@@ -1,22 +1,141 @@
 {
-	"movies": [
+	"restaurants": [
 		{
-			"Title": "Lost In Translation",
-			"Director": "Sofia Coppola",
-			"Rating": "R",
-			"Year": "2003"
+			"Name": "Nanban",
+			"Rating": "4.3 (475)",
+			"PriceRange": "$10–20",
+			"Cuisine": "Asian"
 		},
 		{
-			"Title": "Casino Royale",
-			"Director": "Martin Campbell",
-			"Rating": "PG-13",
-			"Year": "2006"
+			"Name": "Kyuramen x TBaar - Pittsburgh",
+			"Rating": "4.7 (609)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Ramen"
 		},
 		{
-			"Title": "The Dark Knight",
-			"Director": "Christopher Nolan",
-			"Rating": "PG-13",
-			"Year": "2008"
+			"Name": "Reva Modern Indian Cuisine",
+			"Rating": "4.6 (410)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Indian"
+		},
+		{
+			"Name": "PaPa J's Twin Plaza",
+			"Rating": "4.4 (388)",
+			"PriceRange": "$$$",
+			"Cuisine": "Italian"
+		},
+		{
+			"Name": "Noodlehead",
+			"Rating": "4.6 (3,470)",
+			"PriceRange": "$10–20",
+			"Cuisine": "Thai"
+		},
+		{
+			"Name": "KuJiRa Sushi & Bar",
+			"Rating": "4.4 (614)",
+			"PriceRange": "$30–50",
+			"Cuisine": "Restaurant"
+		},
+		{
+			"Name": "The Eagle - Pittsburgh",
+			"Rating": "4.4 (1,204)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Restaurant"
+		},
+		{
+			"Name": "Nicky's Thai Kitchen",
+			"Rating": "4.3 (2,432)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Thai"
+		},
+		{
+			"Name": "Con Alma",
+			"Rating": "4.5 (917)",
+			"PriceRange": "$50–100",
+			"Cuisine": "Restaurant"
+		},
+		{
+			"Name": "Bae Bae's",
+			"Rating": "4.5 (1,137)",
+			"Status": "Temporarily Closed"
+		},
+		{
+			"Name": "The Abbey on Butler Street",
+			"Rating": "4.3 (2,278)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Restaurant"
+		},
+		{
+			"Name": "Pho Van Pittsburgh",
+			"Rating": "4.5 (1,035)",
+			"PriceRange": "$10–20",
+			"Cuisine": "Vietnamese"
+		},
+		{
+			"Name": "gi-jin",
+			"Rating": "4.6 (384)",
+			"PriceRange": "$50–100",
+			"Cuisine": "Sushi"
+		},
+		{
+			"Name": "täkō tôrtä",
+			"Rating": "4.1 (303)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Restaurant"
+		},
+		{
+			"Name": "Mercurio's Shadyside",
+			"Rating": "4.6 (1,313)",
+			"PriceRange": "$10–20",
+			"Cuisine": "Italian"
+		},
+		{
+			"Name": "Chinatown Inn",
+			"Rating": "4.3 (1,671)",
+			"PriceRange": "$10–20",
+			"Cuisine": "Chinese"
+		},
+		{
+			"Name": "Golden Gai",
+			"Rating": "4.5 (73)",
+			"PriceRange": "$50–100",
+			"Cuisine": "Japanese"
+		},
+		{
+			"Name": "Nan Xiang Soup Dumplings - Pittsburgh",
+			"Rating": "4.8 (963)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Restaurant"
+		},
+		{
+			"Name": "Kura Revolving Sushi Bar",
+			"Rating": "4.3 (1,045)",
+			"PriceRange": "$30–50",
+			"Cuisine": "Sushi"
+		},
+		{
+			"Name": "DiAnoia's Eatery",
+			"Rating": "4.6 (2,235)",
+			"PriceRange": "$$",
+			"Cuisine": "Italian"
+		},
+		{
+			"Name": "APTEKA",
+			"Rating": "4.7 (1,728)",
+			"PriceRange": "$20–30",
+			"Cuisine": "Eastern European"
+		},
+		{
+			"Name": "FET-FISK restaurant + bar",
+			"Rating": "4.8 (300)",
+			"PriceRange": "$50–100",
+			"Cuisine": "Restaurant"
+		},
+		{
+			"Name": "Pusadee's Garden",
+			"Rating": "4.7 (1,138)",
+			"PriceRange": "$50–100",
+			"Cuisine": "Thai"
 		}
 	]
 }
